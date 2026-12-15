@@ -1,16 +1,40 @@
-package lineales;
+package stacks;
 
 import java.util.Stack;
 
 import models.Person;
 
-public class StackEjemplos {
+public class StacksEjemplos {
 
-    public StackEjemplos() {
+    public StacksEjemplos() {
         runEjemplo1();
         runEjemplo2();
         runEjemplo3();
+        //runEjemplo4();
     }
+   /*  private void runEjemplo4(){
+        System.out.println("\nE4 -> Validador");
+        //(a+b) -> True
+        //(a+b) -> False
+        //(a+b) -> False
+        String c = "(()[]";
+        Stack s = new Stack();
+        for(char | : c){
+            if(c == "(" || c == "[" || c == "{"){
+                s.push(c);
+            if(c ==")"|| c =="]"|| c== "}"){
+                u = s.pop();
+                if(u mismotipo c)
+                    continua sino retunr false
+
+            }
+
+        }
+    }
+
+        
+
+    }*/
     private void runEjemplo3(){
         System.out.println("\nE3 -> Stack con objetos");
         Stack<Person> stack = new Stack<>();
@@ -47,7 +71,6 @@ public class StackEjemplos {
 
         System.out.println("-------------------------");
     }
-    
     private void runEjemplo1(){
         System.out.println("E1 Stack con arreglo");
 
