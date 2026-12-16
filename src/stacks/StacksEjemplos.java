@@ -12,7 +12,7 @@ public class StacksEjemplos {
         runEjemplo3();
         //runEjemplo4();
     }
-   /*  private void runEjemplo4(){
+   /*private void runEjemplo4(){
         System.out.println("\nE4 -> Validador");
         //(a+b) -> True
         //(a+b) -> False
